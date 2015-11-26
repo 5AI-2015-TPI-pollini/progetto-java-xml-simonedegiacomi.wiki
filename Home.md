@@ -1,6 +1,17 @@
 #WeatherProject - Wiki
 
 ***
+## Used Technologies:
+* **JavaFX**: used to create the GUI
+* **Google Geocode**: used to find the coordinates of an address
+* **OpenWeatherMap**: used to retrive weather informations
+* **HTTP**: used to request and retrive the data
+* **XML** and **JSON**: type of response data
+* **XPath**: used to easily extract informations from a XML document
+* **JSON Object Library**: used to parse and extract data from the JSON response
+* **Java Properties**: used to store the app onfiguration
+
+***
 ## Configuration File
 WeatherProject use a configuration file called '.wpconfig' where are stored the proxy configuration and the api key used to query the OpenWeatherMap service. This file can be edit from the 'Preferences' pane inside the program or manually editing the hidden XML file.
 
