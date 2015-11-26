@@ -12,5 +12,6 @@ When the user start typing, the program start a new thread and make an http conn
 * JSON: Using JSON the response is parsed using the JSONObject Library.
 
 Because the response can contains more than one address, the program shows a list of matching addresses. When the user click on an address the meteo data is retrived. In this case 2 http connections are made:
+
 1. The current weather data
 2. The weather forecast data (for the next 5 days)
