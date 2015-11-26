@@ -6,6 +6,7 @@ WeatherProject use a configuration file called '.wpconfig' where are stored the 
 
 ***
 ## Retriving Data
+All the data is retrived from http connections, that are made in separate thread. Onche the data is retrived and all the informations are extracted, a new runnable containing the code needed to update the graphics is created and the gui is informed to execute that runnable on the graphics thread.
 ### Geocode: Address to Coordinate
 When the user start typing, the program start a new thread and make an http connection to google, specifing the inserted address. When the result is retriver in XML or JSON the response is analized:
 * XML: The data is retrived from the XML Document using XPath. In this case the data extracted from the docuement are the coordinate and the fformatted string of the address (the complete name).
@@ -16,6 +17,11 @@ Because the response can contains more than one address, the program shows a lis
 When the user click on an address the meteo data is retrived. In this case 2 http connections are made:
 
 1. The request for the current weather data
-2. The request fot the weather forecast data (for the next 5 days)
+2. The request for the weather forecast data
 
-Also in 
+The response can be a XML document oer a JSON object:
+* XML: The data is extracted with XPath like the GeoCode response. In thi case the involved data are the temperatures, pressure, humidity and the name of the icon
+* JSON: 
+
+### Weather Icons
+Finally are downloaded the icons, always from OpenWeatherMap. The icons are in png format, and once they are retriver, a new Image (javafx.image) is instanciated.
