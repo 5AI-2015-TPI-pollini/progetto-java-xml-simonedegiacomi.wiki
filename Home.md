@@ -38,3 +38,8 @@ Finally are downloaded the icons, always from OpenWeatherMap. The icons are in p
 
 ### Keep the configuration
 WeatherProject use a configuration file called 'wp_config.xml' where are stored the proxy configuration and the api key used to query the OpenWeatherMap service. This file can be edited from the 'Preferences' window inside the program or manually editing the XML file. Inside the code, a singleton class called Config loads this file at the beginning. When the user change something from the preferences window, the program saves the file and applies the new configuration, setting the proxy or instantiating new objecs. When the proxy informations are changed, the program also make a new test connection to verify the new settings.
+
+***
+### UML Diagram
+#### Classes
+You can find the classes uml diagram at: https://github.com/5AI-2015-TPI-pollini/progetto-java-xml-simonedegiacomi/blob/master/uml/classes.svg
