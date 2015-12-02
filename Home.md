@@ -42,4 +42,4 @@ WeatherProject use a configuration file called 'wp_config.xml' where are stored 
 ***
 ### UML Diagram
 #### Classes
-You can find the classes uml diagram at: https://github.com/5AI-2015-TPI-pollini/progetto-java-xml-simonedegiacomi/blob/master/uml/classes.svg
+You can find the classes uml diagram at: https://github.com/5AI-2015-TPI-pollini/progetto-java-xml-simonedegiacomi/blob/master/uml/
